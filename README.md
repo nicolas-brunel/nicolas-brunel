@@ -28,7 +28,7 @@ I build and document home labs to practice what I learn: Cisco, firewalls, Activ
 
 ## 📜 Certifications
 
-CompTIA A+ · CompTIA Network+ · CompTIA Security+ · Microsoft AZ-900 · Cisco CCNA *(in progress)*
+CompTIA A+ · CompTIA Network+ · CompTIA Server+ · CompTIA Security+ · Microsoft AZ-900 · Cisco CCNA
 
 ## 📫 Contact
 
