@@ -7,7 +7,7 @@ I build and document home labs to practice what I learn: Cisco, firewalls, Activ
 
 ## 🔧 Currently
 
-- Systems administrator (work-study until August 2027) in a hybrid environment of ~800 users: **Active Directory**, **Entra ID**, **Intune**, **Azure**
+- Systems administrator (work-study until August 2027) in a hybrid environment of ~400 users: **Active Directory**, **Entra ID**, **Intune**, **Azure**
 - Automating my lab with **Ansible** (updates, Wazuh agents, SSH hardening, Ansible Vault) — next: **Python** for network automation
 
 ## 📂 Projects
